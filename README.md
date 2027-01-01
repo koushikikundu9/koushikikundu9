@@ -111,7 +111,7 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=koushikikundu9&theme=tokyonight" alt="GitHub streak" />
 </p>
 <p align="center">
-  <img src="[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=koushikikundu9&layout=compact&theme=tokyonight)](https://github.com/koushikikundu9)" alt="Top languages" />
+  <img src="![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=koushikikundu9&layout=compact&theme=tokyonight)" alt="Top languages" />
 </p>
 
 ---
